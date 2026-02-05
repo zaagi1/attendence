@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">AttendanceSys</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="attendance.html" class="active">Attendance</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Attendance Section -->
+    <div class="container">
+        <h1><b style="color: blue;">Student Attendance</b></h1>
+
+        <input type="text" id="studentName" placeholder="Enter student name">
+
+        <select id="status">
+            <option value="">Select status</option>
+            <option value="Present">Present</option>
+            <option value="Absent">Absent</option>
+        </select>
+
+        <button onclick="addAttendance()">Add Attendance</button>
+
+        <p id="error" class="error"></p>
+
+        <ul id="list"></ul>
+
+        <div class="summary">
+            <p>Present: <span id="presentCount">0</span></p>
+            <p>Absent: <span id="absentCount">0</span></p>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
